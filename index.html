@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>정덕초 AI·에듀테크 활용 약속</title>
+    <meta name="description" content="정덕초 초등학생이 5대 핵심 가치를 익히고 약속 배지를 모아 나만의 다짐서를 완성하는 클레이모피즘 웹앱입니다." />
+    <meta property="og:title" content="정덕초 AI·에듀테크 활용 약속" />
+    <meta property="og:description" content="정덕초 초등학생이 5대 핵심 가치를 익히고 약속 배지를 모아 나만의 다짐서를 완성하는 클레이모피즘 웹앱입니다." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="viewport-wrap">
+      <div id="app-stage" class="app-stage" role="application" aria-label="정덕초 AI·에듀테크 활용 약속">
+        <!-- 배경 그림 레이어 (16:9 그림을 16:10 무대 중앙에 정확히 맞춤) -->
+        <div id="bg-layer" class="bg-layer" aria-hidden="true">
+          <div id="bg-canvas" class="bg-canvas">
+            <img id="bg-image" class="bg-image" src="assets/clay_studio_bg.jpg" alt="" />
+          </div>
+          <div id="bg-veil" class="bg-veil"></div>
+        </div>
+
+        <!-- 화면 내용이 그려지는 영역 -->
+        <div id="screen-root" class="screen-root"></div>
+      </div>
+    </main>
+
+    <script src="content.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
